@@ -1,3 +1,17 @@
 .background {
     background-color: blanchedalmond;
 }
+
+.lasagna-blocks{
+    background-color: orange;
+    border: 6px solid yellow;
+}
+.lasagna-title{
+    margin-right: 850px;
+}
+.lasagna-sub-title {
+    margin-right: 1220px;
+}
+.lasagna-sub-sub-title{
+    margin-right: 1270px;
+}
